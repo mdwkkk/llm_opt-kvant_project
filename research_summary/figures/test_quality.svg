@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="650" height="395" preserveAspectRatio="xMinYMin meet" viewBox="0 0 650 395" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="650" height="395"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-395)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="650" height="395" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="50" y="367" style="font-family: ArticleSans; font-size: 13px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,734) scale(1,-1)">Качество классификации на test</text>
+			<text x="50" y="349" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(33%,33%,33%); stroke:none;" transform="translate(0,698) scale(1,-1)">2 211 сообщений; показаны точечные оценки метрик</text>
+			<path d="M 62,65 L 612,65 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="62.0" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,124) scale(1,-1)">0.00</text>
+			<path d="M 62,112.6 L 612,112.6 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="109.6" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,219) scale(1,-1)">0.20</text>
+			<path d="M 62,160.2 L 612,160.2 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="157.2" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,314) scale(1,-1)">0.40</text>
+			<path d="M 62,207.8 L 612,207.8 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="204.8" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,409) scale(1,-1)">0.60</text>
+			<path d="M 62,255.4 L 612,255.4 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="252.4" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,504) scale(1,-1)">0.80</text>
+			<path d="M 62,303 L 612,303 Z" style="stroke: rgb(86%,86%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="32.9609375" y="300.0" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,600) scale(1,-1)">1.00</text>
+			<path d="M 62,65 L 62,303 Z" style="stroke: rgb(26%,26%,26%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="62" y="316" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,632) scale(1,-1)">Значение метрики</text>
+			<rect x="114.0" y="65" width="36.0" height="99.46268656716416" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,45%,63%); fill-rule: evenodd;"/>
+			<text x="117.129150390625" y="172.46268656716416" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,344) scale(1,-1)">0.4179</text>
+			<rect x="160.0" y="65" width="36.0" height="88.43916385982962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,46%,9%); fill-rule: evenodd;"/>
+			<text x="163.129150390625" y="161.43916385982962" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,322) scale(1,-1)">0.3716</text>
+			<text x="133.80126953125" y="43" style="font-family: ArticleSans; font-size: 10px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,86) scale(1,-1)">Baseline</text>
+			<rect x="294.0" y="65" width="36.0" height="180.1953867028494" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,45%,63%); fill-rule: evenodd;"/>
+			<text x="297.129150390625" y="253.1953867028494" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,506) scale(1,-1)">0.7571</text>
+			<rect x="340.0" y="65" width="36.0" height="177.54188612056424" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,46%,9%); fill-rule: evenodd;"/>
+			<text x="343.129150390625" y="250.54188612056424" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,501) scale(1,-1)">0.7460</text>
+			<text x="322.2607421875" y="43" style="font-family: ArticleSans; font-size: 10px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,86) scale(1,-1)">LoRA</text>
+			<rect x="474.0" y="65" width="36.0" height="177.50429669832656" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,45%,63%); fill-rule: evenodd;"/>
+			<text x="477.129150390625" y="250.50429669832656" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,501) scale(1,-1)">0.7458</text>
+			<rect x="520.0" y="65" width="36.0" height="174.6182136163307" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,46%,9%); fill-rule: evenodd;"/>
+			<text x="523.129150390625" y="247.6182136163307" style="font-family: ArticleSans; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,495) scale(1,-1)">0.7337</text>
+			<text x="498.3251953125" y="43" style="font-family: ArticleSans; font-size: 10px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,86) scale(1,-1)">QLoRA</text>
+			<rect x="375" y="326" width="12" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,45%,63%); fill-rule: evenodd;"/>
+			<text x="393" y="325" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,650) scale(1,-1)">Accuracy</text>
+			<rect x="480" y="326" width="12" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,46%,9%); fill-rule: evenodd;"/>
+			<text x="498" y="325" style="font-family: ArticleSans; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,650) scale(1,-1)">Macro-F1</text>
+		</g>
+	</g>
+</svg>

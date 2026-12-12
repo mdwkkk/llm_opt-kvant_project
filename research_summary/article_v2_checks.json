@@ -1,0 +1,28 @@
+{
+  "version": "manuscript_ru_v2.md",
+  "date": "2026-12-11",
+  "figures": 4,
+  "png_and_svg": true,
+  "abbreviations": true,
+  "appendices": 3,
+  "references": 11,
+  "no_new_experiments": true,
+  "online_reference_check": "unavailable",
+  "bibliography_status": "working GOST-style entries with author-provided access dates; final university template check pending",
+  "citation_first_occurrence_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "dataset_article_reference": 8,
+  "dataset_repository_reference": 11,
+  "access_dates_source": "user-provided, not independently verified"
+}

@@ -1,0 +1,43 @@
+{
+  "source_directory": "/Users/ysl11/Downloads",
+  "files": [
+    {
+      "file": "inference_batchsize_lora_all_runs.csv",
+      "bytes": 2261,
+      "sha256": "de6ec039feeca5b9f534ad30bfedc6fb5443e517923891faff042f5e2c9d87bb"
+    },
+    {
+      "file": "inference_batchsize_predictions.csv",
+      "bytes": 107835,
+      "sha256": "752f5d2101a8cff0e2f46abd77e5263996239064be87004067ab85bb10de0c0b"
+    },
+    {
+      "file": "inference_batchsize_protocol.json",
+      "bytes": 6692,
+      "sha256": "149291e0ac336e1744c252954104f064aa1aa6df15f5daa4503b579e0acd9ee7"
+    },
+    {
+      "file": "inference_batchsize_summary.csv",
+      "bytes": 1946,
+      "sha256": "a7f9a9f94a269c9f7d937f7c32e14db69f9d1c99c58010d1a66c40ff9633227a"
+    },
+    {
+      "file": "inference_batchsize_all_runs.csv",
+      "bytes": 6701,
+      "sha256": "aa30b5b1a0f070ba674a1c53d99d2dfe21994d9ae49bd9b73832c60fe13a6565"
+    }
+  ],
+  "checks": {
+    "summary_rows": 9,
+    "prediction_rows": 1800,
+    "raw_lora_run_rows": 15,
+    "all_nine_quality_metrics_recomputed": true,
+    "all_ids_and_labels_aligned": true,
+    "all_lora_summary_statistics_recomputed": true,
+    "pilot_text_hash_independently_verified": false,
+    "raw_all_model_run_rows": 45,
+    "all_nine_summary_statistics_recomputed": true,
+    "all_lora_rows_match_previous_file": true
+  },
+  "archive_status": "Complete for supplied batch-size benchmark results; methodological limitations remain as documented."
+}

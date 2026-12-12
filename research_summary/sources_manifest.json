@@ -1,0 +1,216 @@
+{
+  "assembled_date": "2026-11-29",
+  "experiment_dates": "Historical dates as recorded in notebook; new benchmark session date not independently recorded.",
+  "sources": [
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/batchsize_benchmark/inference_batchsize_summary.csv",
+      "bytes": 1946,
+      "sha256": "a7f9a9f94a269c9f7d937f7c32e14db69f9d1c99c58010d1a66c40ff9633227a"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/batchsize_benchmark/inference_batchsize_all_runs.csv",
+      "bytes": 6701,
+      "sha256": "aa30b5b1a0f070ba674a1c53d99d2dfe21994d9ae49bd9b73832c60fe13a6565"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/batchsize_benchmark/inference_batchsize_predictions.csv",
+      "bytes": 107835,
+      "sha256": "752f5d2101a8cff0e2f46abd77e5263996239064be87004067ab85bb10de0c0b"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/batchsize_benchmark/inference_batchsize_protocol.json",
+      "bytes": 6692,
+      "sha256": "149291e0ac336e1744c252954104f064aa1aa6df15f5daa4503b579e0acd9ee7"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/batchsize_benchmark/validation_results.json",
+      "bytes": 1217,
+      "sha256": "ffa64522b4058031c5e81646a8077ffb53669f736b2324a2e54c8198a8c672c3"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/paired_bootstrap_results.json",
+      "bytes": 3831,
+      "sha256": "c2872ee927787fedb69ced94fff8a297682992d242cd4a329c530d24be935d64"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/paired_bootstrap_summary.csv",
+      "bytes": 636,
+      "sha256": "85679abf23bcbfa6a330c5dc7485b56e5934fb436695c733a8c0e837a8cccfc9"
+    },
+    {
+      "path": "/Users/ysl11/Documents/Codex/2026-11-29/llm-end-to-end-optimization-of/outputs/adapter_audit_details.json",
+      "bytes": 368544,
+      "sha256": "107f7c51f36cbff56971004faacbe7290f51c9965a33ca1b3743b7da71911233"
+    },
+    {
+      "path": "/Users/ysl11/Downloads/inference_benchmark_summary.csv",
+      "bytes": 604,
+      "sha256": "d6f0b75fad0eb73abd355f131ba0686934fdbc7434c8c6b7a3f097b9575326ee"
+    },
+    {
+      "path": "/Users/ysl11/Downloads/notebook750a6b908d-2.ipynb",
+      "bytes": 248238,
+      "sha256": "026afafd4b74883783e93aa69b308ec9b248cafa0515d8f0a5aaa36e637f6c6b"
+    },
+    {
+      "path": "/Users/ysl11/Library/Mobile Documents/com~apple~CloudDocs/2_course/Научка/Эксперименты/lora_test_predictions.csv",
+      "bytes": 323265,
+      "sha256": "9992cb177a9e4d700544ab6c1fd46dbf098fb503aa24b5ce30c5b0412e21457d"
+    },
+    {
+      "path": "/Users/ysl11/Library/Mobile Documents/com~apple~CloudDocs/2_course/Научка/Эксперименты/qlora_test_predictions_recovered.csv",
+      "bytes": 327670,
+      "sha256": "e7510a0d147b8507db38da0479d8c03b74bdb17479ad89c5bb3f6d2d1a35dedf"
+    }
+  ],
+  "notes": [
+    "Baseline test metrics derived from notebook cell 30 confusion matrix.",
+    "Training values transcribed from notebook cells 47 and 83.",
+    "No new confidence intervals or significance tests calculated in consolidation.",
+    "Files read without modifying original inputs."
+  ],
+  "deliverables": [
+    {
+      "file": "adapter_storage.csv",
+      "sha256": "73895b3657a6d6ceb62bcdc3a4c09ff002cc80fe76072323b9765e24e1e42084"
+    },
+    {
+      "file": "article_v2_checks.json",
+      "sha256": "0fdd90486223566655ef749cf029b9590134ffebaf7a9fbdb5e8a14796fb4362"
+    },
+    {
+      "file": "benchmark_source_archive/batchsize_audit_report.md",
+      "sha256": "ac23c10e992e1510c8bcc1a036488737bfa91cbb6b1d69f83f89a65479f47f2f"
+    },
+    {
+      "file": "benchmark_source_archive/inference_batchsize_all_runs.csv",
+      "sha256": "aa30b5b1a0f070ba674a1c53d99d2dfe21994d9ae49bd9b73832c60fe13a6565"
+    },
+    {
+      "file": "benchmark_source_archive/inference_batchsize_lora_all_runs.csv",
+      "sha256": "de6ec039feeca5b9f534ad30bfedc6fb5443e517923891faff042f5e2c9d87bb"
+    },
+    {
+      "file": "benchmark_source_archive/inference_batchsize_predictions.csv",
+      "sha256": "752f5d2101a8cff0e2f46abd77e5263996239064be87004067ab85bb10de0c0b"
+    },
+    {
+      "file": "benchmark_source_archive/inference_batchsize_protocol.json",
+      "sha256": "149291e0ac336e1744c252954104f064aa1aa6df15f5daa4503b579e0acd9ee7"
+    },
+    {
+      "file": "benchmark_source_archive/inference_batchsize_summary.csv",
+      "sha256": "a7f9a9f94a269c9f7d937f7c32e14db69f9d1c99c58010d1a66c40ff9633227a"
+    },
+    {
+      "file": "benchmark_source_archive/manifest.json",
+      "sha256": "b0bd1714c38da6e01d0e1ddd785d795b64caba84819f1cb88a3288a7f6f6b0a7"
+    },
+    {
+      "file": "benchmark_source_archive/validation_results.json",
+      "sha256": "ffa64522b4058031c5e81646a8077ffb53669f736b2324a2e54c8198a8c672c3"
+    },
+    {
+      "file": "conclusion.md",
+      "sha256": "b70a6ae9b3d8319cf599ff613e76410bce1a9f0b43b44a7538160c19f47e082a"
+    },
+    {
+      "file": "conclusion_draft.md",
+      "sha256": "d9c0c3a61168feb075303988a025660e5c029bdfb187ce4d193d2f59fff66e12"
+    },
+    {
+      "file": "discussion_draft.md",
+      "sha256": "1eaf6a4b64380eb2fb72ca9982ed28d233ee260567c3691506d1d34b67125f2a"
+    },
+    {
+      "file": "editorial_checks.md",
+      "sha256": "1b0441ce501b753186d42d4c2334c2c6962ec21c01b5d446b6f6766db8e8c2b8"
+    },
+    {
+      "file": "figures/confusion_matrices_test.png",
+      "sha256": "1b90d987e18f0582d4300959cdc7366d9010b1e69ff3215c4411e6f0da844b81"
+    },
+    {
+      "file": "figures/confusion_matrices_test.svg",
+      "sha256": "cb24a04802557219d072c9ff2ab6147b0aef3cff868f6296c79e863bb48e5661"
+    },
+    {
+      "file": "figures/memory_batch8.png",
+      "sha256": "ac9b0ddf7e00b179dda87c1a9a0dc37f9a569f7d630e5c6805ba3dab3189d1fc"
+    },
+    {
+      "file": "figures/memory_batch8.svg",
+      "sha256": "c505d90fcdafe7ae9ec6129cc3725dbf9f3f8d126b0b5d1134387b4dd48b08f4"
+    },
+    {
+      "file": "figures/test_quality.png",
+      "sha256": "f95628cae6c248a26cdcdb818bd791534fd0195ead935a82293d1a1537996cca"
+    },
+    {
+      "file": "figures/test_quality.svg",
+      "sha256": "48489a695d8438ca60ec7c44cf6af90303f6f7c9b4b9dc5b6da518e88d5584a9"
+    },
+    {
+      "file": "figures/throughput_batch_size.png",
+      "sha256": "681b0250dfdfa89a59d20a469f2ab2209e1d637f6b79fce5f19557ef756129be"
+    },
+    {
+      "file": "figures/throughput_batch_size.svg",
+      "sha256": "63bf693c1c2b321e2325e2c27459791f6f69840536f2a9f74c515fe6373fe708"
+    },
+    {
+      "file": "historical_training.csv",
+      "sha256": "1da2939946692357014337bf4d335e2a060a5eb05a89b37d63bfc5923f54452f"
+    },
+    {
+      "file": "inference_batchsize.csv",
+      "sha256": "f62bae9fe7830fffb4c756f0f55d690c2451bea0cf4130ece34af9fc12cdfb86"
+    },
+    {
+      "file": "inference_bs1_initial.csv",
+      "sha256": "0fbb941c805a2a006849738571d2f30543d6a1e18afa92e4c7c248a2a536e01c"
+    },
+    {
+      "file": "introduction_related_work_sources.md",
+      "sha256": "1f82a0114d089ae050ae36284b4314a1da035467be4a4bb17f0c007283fdbba7"
+    },
+    {
+      "file": "limitations.csv",
+      "sha256": "7f6cbde8b602b41e9a45ceeca769a906288423e1a643c472c01feb24e5c88748"
+    },
+    {
+      "file": "manuscript_draft_ru.md",
+      "sha256": "68c13a8617d1c8f701a245000668054b701c20ef22f82afca6e7fc8319053368"
+    },
+    {
+      "file": "manuscript_ru_v2.md",
+      "sha256": "a131fe77187f0c654cccad081e3fa6dc825915f35394cd9828dbeee55bdf618c"
+    },
+    {
+      "file": "methodology_experimental_setup.md",
+      "sha256": "c682707c493ae3ccaaa0adbd07854f24eee2817bf2ba3f9b96d9ee35b61d1d7e"
+    },
+    {
+      "file": "quality_bootstrap.csv",
+      "sha256": "85679abf23bcbfa6a330c5dc7485b56e5934fb436695c733a8c0e837a8cccfc9"
+    },
+    {
+      "file": "research_results_summary.md",
+      "sha256": "2c4e468cf840f7c0e1f30b9498a8e449a2aa16e9c4550e6c8eb30cc58e72d998"
+    },
+    {
+      "file": "test_class_metrics.csv",
+      "sha256": "5678d7b8e56b625b8a2286be2fa9130342402812c94f36b81db09065c0600fc2"
+    },
+    {
+      "file": "test_confusion_matrices.csv",
+      "sha256": "a1bb9ef42914d7a494405509d7824d874968376c0ff477d083d1ceed82e3d661"
+    },
+    {
+      "file": "test_quality.csv",
+      "sha256": "c45670bb163eed430e3a8a98bfb032844fb5c541ebc76b7436fd90f194b4caa2"
+    }
+  ],
+  "latest_manuscript": "manuscript_ru_v2.md",
+  "editorial_date": "2026-12-11"
+}

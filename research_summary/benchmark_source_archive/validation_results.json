@@ -1,0 +1,63 @@
+{
+  "validated_rows": 45,
+  "validated_configurations": [
+    {
+      "model": "Baseline",
+      "batch_size": 1,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "Baseline",
+      "batch_size": 4,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "Baseline",
+      "batch_size": 8,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "LoRA",
+      "batch_size": 1,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "LoRA",
+      "batch_size": 4,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "LoRA",
+      "batch_size": 8,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "QLoRA",
+      "batch_size": 1,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "QLoRA",
+      "batch_size": 4,
+      "repeats": 5,
+      "summary_matches": true
+    },
+    {
+      "model": "QLoRA",
+      "batch_size": 8,
+      "repeats": 5,
+      "summary_matches": true
+    }
+  ],
+  "all_lora_rows_match_previous_file": true,
+  "all_run_invalid_counts_zero": true,
+  "all_run_generated_tokens": 400,
+  "all_run_outputs_match_first": true
+}
