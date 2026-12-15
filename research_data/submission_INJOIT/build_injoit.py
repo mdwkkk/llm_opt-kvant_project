@@ -22,7 +22,7 @@ note_anchor = deepcopy(doc.paragraphs[0]._p)
 doc._body.clear_content()
 doc._body._body.insert(0,note_anchor)
 doc.core_properties.title = "Экспериментальная оценка локального инференса компактных языковых моделей при ограничениях видеопамяти"
-doc.core_properties.author = 'Д. Е. Анисимов, Г. В. Десятков, Е. Степанов, А. В. Щербинин'
+doc.core_properties.author = 'Д. Е. Анисимов, Г. В. Десятков, Е. А. Степанов, А. В. Щербинин'
 doc.core_properties.subject = 'Экспериментальная оценка локального инференса'
 doc.core_properties.comments = ''
 doc.core_properties.keywords = 'локальный инференс, квантование, GGUF, KV-кэш, QLoRA'
@@ -229,7 +229,7 @@ for line in ru.splitlines():
     if not line: continue
     if line.startswith('# '):
         doc.add_paragraph(line[2:],style='Title')
-        doc.add_paragraph('Д. Е. Анисимов, Г. В. Десятков, Е. Степанов, А. В. Щербинин',style='Authors')
+        doc.add_paragraph('Д. Е. Анисимов, Г. В. Десятков, Е. А. Степанов, А. В. Щербинин',style='Authors')
     elif line.startswith('## '):
         heading(line[3:],1)
     elif line.startswith('### '): heading(line[4:],2)
@@ -269,7 +269,7 @@ references(work/'manuscript_en_mdpi.md','## References','References')
 blob=BytesIO()
 doc.save(blob)
 ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
-footnote_contact='Д. Е. Анисимов, Г. В. Десятков, Е. Степанов и А. В. Щербинин — Институт радиоэлектроники и информационных технологий — РТФ, Уральский федеральный университет, Екатеринбург, Россия. Контактный автор — Д. Е. Анисимов (qsxft.net@gmail.com).'
+footnote_contact='Д. Е. Анисимов, Г. В. Десятков, Е. А. Степанов и А. В. Щербинин — Институт радиоэлектроники и информационных технологий — РТФ, Уральский федеральный университет, Екатеринбург, Россия. Контактный автор — Д. Е. Анисимов (qsxft.net@gmail.com).'
 with ZipFile(blob) as contents, ZipFile(out/'Manuscript_RU_INJOIT_final.docx','w') as final:
     for folder in contents.infolist():
         data=contents.read(folder.filename)
